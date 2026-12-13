@@ -1596,6 +1596,14 @@ img {
   font-size: 0.78rem;
   color: var(--gray);
 }
+.testimonial-card .testimonial-top {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100%;
+  margin-bottom: 18px;
+}
 
 /* ===== CONTACT SECTION ===== */
 .contact-section {
